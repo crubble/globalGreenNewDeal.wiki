@@ -26,7 +26,7 @@ There are three key ways to accelerate the creation of computer codes, experimen
 There are three key ways to establish Moore's Law like growth of Functional Fusion technologies as they are proven at the prototype stage
 
 * Entrepreneurial Start Ups
-* Global granting communities and VC to provide access to capital
+* Global granting and venture capital communities to provide access to capital
 * Both public domain and protected IP development
 
 ## Space Exploration and Settlement
