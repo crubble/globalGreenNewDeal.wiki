@@ -23,7 +23,7 @@ There are three key ways to accelerate the creation of computer codes, experimen
 
 ## 3 Foundations for Functional Fusion Hypergrowth
 
-There are three key ways to establish Moores Law like growth of Functional Fusion technologies as they are proven at the prototype stage
+There are three key ways to establish Moore's Law like growth of Functional Fusion technologies as they are proven at the prototype stage
 
 * Entrepreneurial Start Ups
 * Global granting communities and VC to provide access to capital
