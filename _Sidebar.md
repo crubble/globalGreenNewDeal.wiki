@@ -1,4 +1,4 @@
-### The Global Green New Deal
+[### The Global Green New Deal](home)
 
 * 3 Pathways to Functional Fusion
 
