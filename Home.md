@@ -2,7 +2,7 @@
 
 There is only one technology that can slow and even reverse climate change in the coming decades : Fusion Power
 
-The dream of this program is to create a global crash program to create a Functional Fusion Power Plant Prototype by the year 2030 and that this prototype be suitable for rapid production and adoption on a global scale. The goal is to provide a dramatic increase in the availability of affordable, carbon free, clean power to people around the world. Dramatically increasing abundance and opportunity without further damaging the environment and that can be the foundation for a Global Green New Deal.
+The dream of this program is to create a global crash program to create a Functional Fusion Power Plant prototype by the year 2030 and that this prototype be suitable for rapid production and adoption on a global scale. The goal is to provide a dramatic increase in the availability of affordable, carbon free, clean power to people around the world. Dramatically increasing abundance and opportunity without further damaging the environment and that can be the foundation for a Global Green New Deal.
 
 ## 3 Pathways to Functional Fusion
 
