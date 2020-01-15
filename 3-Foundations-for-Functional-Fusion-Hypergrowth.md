@@ -1,4 +1,4 @@
-# 3 Foundations for Functional Fusion Hypergrowth
+## 3 Foundations for Functional Fusion Hypergrowth
 
 There are three key ways to establish Moore's Law like growth of Functional Fusion technologies as they are proven at the prototype stage
 
