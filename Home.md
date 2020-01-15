@@ -31,7 +31,7 @@ There are three key ways to establish Moore's Law like growth of Functional Fusi
 
 ## Space Exploration and Settlement
 
-Just as the Apollo Program pushed the limits of digital technology to create the first compact personal computer to control the command and landing modules, providing a level of reliability and compactness not needed or achievable with any other endeavor thereby establishing the Moore's Law of exponential growth that continues to this day, a program to develop functional fusion power plants suitable for a spaceX Starship would push Functional Fusion to a point of rapid adoption and wide distribution.
+Just as the Apollo Program pushed the limits of digital technology to create the first compact personal computers to control the Apollo command and landing modules, demanding a level of reliability and compactness not achievable with any other endeavor thereby establishing the Moore's Law of exponential growth that continues to this day in digital electronics, a program to develop functional fusion power plants suitable for a spaceX Starship would push Functional Fusion to a point of rapid adoption and wide distribution.
 
 The goal is to create a fusion power plant that could fit in a Starship class vehicle, providing megawatts of power for the ion propulsion needed for long duration, deep space mission and to then provide megawatts of power for the settlement on Luna, Mars or the icy moons of Jupiter and Saturn.
 
